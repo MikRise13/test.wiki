@@ -8,7 +8,15 @@ Install Swagger editor contained in the repository : `path`
 
 The specification file is located here: [API specification](/MikRise13/test/blob/master/openapi.yaml)
 
-# Development of a new version of the API specification and rules for working with git branches:
+# Development of a new version of the API specification and rules for working with git branches
+
+### Rules for working with projects and issues
+
+* Use the projects provided by GitHub to separate tasks into scopes.
+* When a issue is created, it must be assigned to a certain scope.
+* Need to move the tasks on the board according to their status.
+
+### Сreating new feature branches and working with them
 
 * Before developing a specific task, the developer must create a new feature branch from **dev** branch.
 * Then ``ckeckout`` to new feature branch locally.
