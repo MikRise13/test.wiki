@@ -26,6 +26,13 @@ The developer has the ability to create and run stub locally for tests. Currentl
 
 Intermediate or final changes are sent to git using commits. All changes **should be applied only** to the current feature branch.
 
+All commits should be linked to tasks. 
+When you add a comment the first line should be the task number:
+
+```
+#2
+your comment
+```
 
 ***
 
