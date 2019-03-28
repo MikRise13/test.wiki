@@ -83,6 +83,8 @@ After the resolution of all conflicts, it is necessary to create PR to ***dev fo
 * If the tests reveal problems, QA teem need to create a bug with a description of the problem and send the current version of the specification for revision.
 * After passing all the tests created Pull Request to **master for specific API version** branch.
 
+![s](https://github.com/MikRise13/test/blob/master/p.jpg)
+
 ***
 
 Git documentation : [https://git-scm.com/doc](https://git-scm.com/doc)
