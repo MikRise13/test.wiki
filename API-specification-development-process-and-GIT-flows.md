@@ -60,4 +60,5 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 ***
 
 Git documentation : [https://git-scm.com/doc](https://git-scm.com/doc)
-Swagger documentation [https://swagger.io/docs/](https://swagger.io/docs/)
+
+Swagger documentation : [https://swagger.io/docs/](https://swagger.io/docs/)
