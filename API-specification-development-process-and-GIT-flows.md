@@ -41,10 +41,12 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 ### Work Rules for CI/SD
 
 После обновления основной ветки разработки CI/SD создает заглушку и публикует ее по адресу host/stubs/{branch_name}
-Как только все задачи текущего спринта выполнены, команда QA тестирует заглушку для основной ветки разработки.
-В это время все PR к другому скоупу задач не должны мержиться в основную ветку разработки.
-Если в ходе тестов выявлены проблемы, необходимо создать issue с описанием проблемы и отправить текущую версию спецификации на доработку.
 
-После прохождения всех тестов создается PR в мастер ветку. Merge осуществляет сотрудник с правами на merge в master
-Создается ветка для конкретной версии API спецификации
-К текущему коммиту добавляется тег с обозначением версии API
+### Preparation for release
+
+* After completing all tasks assigned to the current release, QA team tests the stub for dev branch.
+* At this time, all requests for another release should not merge into dev branch.
+* If the tests reveal problems, QA teem need to create a bug with a description of the problem and send the current version of the specification for revision.
+* After passing all the tests created Pull Request to master branch.
+* Create a branch for a specific version of the API specification.
+* Add a **tag** with the name of the version of the current API specification.
