@@ -57,6 +57,9 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * Create a branch for a specific version of the API specification.
 * Add a **tag** with the name of the version of the current API specification.
 
+### Support for specific specification versions
+
+
 ***
 
 Git documentation : [https://git-scm.com/doc](https://git-scm.com/doc)
