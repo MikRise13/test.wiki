@@ -7,9 +7,9 @@ It is necessary to clone the specification repository to the local developer’s
 
 Install Swagger editor contained in the repository : `path`
 
-### Development of a new version of the API specification and rules for working with git branches:
+# Development of a new version of the API specification and rules for working with git branches:
 
-* Before developing a specific task, you must create a new feature branch froom **dev** branch.
+* Before developing a specific task, the developer must create a new feature branch froom **dev** branch.
 * Locally need to do ``ckeckout`` to new feature branch.
 
 
@@ -46,8 +46,6 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 
 ### Work Rules for CI/SD
 
-После обновления основной ветки разработки CI/SD создает заглушку и публикует ее по адресу host/stubs/{branch_name}
-
 ### Preparation for release
 
 * After completing all tasks assigned to the current release, QA team tests the stub for dev branch.
@@ -57,8 +55,34 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * Create a branch for a specific version of the API specification.
 * Add a **tag** with the name of the version of the current API specification.
 
-### Support for specific specification versions
+# Support for specific specification versions and rules for working with specific version branches:
 
+### Branch creation
+
+* Before developing a specific task, the developer must create a new feature branch froom **dev for specific API version** branch.
+* Locally need to do ``ckeckout`` to new feature branch.
+
+### Pull Request rules for dev branch for specific API version
+
+* Before sending Pull Request, you need to make `pull` from ***dev for specific API version** branch to catch up with other developers.
+After the resolution of all conflicts, it is necessary to create PR to ***dev for specific API version** branch.
+
+* Your changes should be checked by other team members. After checking and confirming your changes, you will have the opportunity to merge into ***dev for specific API version** branch. **Developer must have at least 2 confirmations**.
+
+* If during the review the reviewer left a comment with a question or found an error, he should mark the Pull Request as **need of improvement** before merging.
+
+* The developer must answer all questions and correct all errors, after which the changes are reviewed again.
+
+* The developer having two confirmations, can merge feature branch to **dev for specific API version** branch.
+
+* After the merge is successfully completed, the developer must delete the current feature branch.
+
+### Preparation of improvements to a specific version of the API specification
+
+* After completing all tasks assigned to the current release, QA team tests the stub for **dev for specific API version** branch.
+* At this time, all requests for another release should not merge into **dev for specific API version** branch.
+* If the tests reveal problems, QA teem need to create a bug with a description of the problem and send the current version of the specification for revision.
+* After passing all the tests created Pull Request to **master for specific API version** branch.
 
 ***
 
