@@ -13,6 +13,8 @@ Install Swagger editor contained in the repository : `path`
 * Locally need to do ``ckeckout`` to new feature branch.
 
 
+***
+
 The specification API is developed using a local application **Swagger Editor**.
 
 The editor real-time checks the structure and syntax of the specification, notifies you of the problems found, highlights the erroneous parts of the specification.
@@ -22,6 +24,10 @@ When editing a specification, all changes are automatically saved to the user's 
 The developer has the ability to create a stub and locally deploy it for tests
 
 Intermediate or final changes are sent to git using commits. All changes **should be applied only** to the current feature branch.
+
+
+***
+
 
 ### Pull Request rules for dev branch
 
