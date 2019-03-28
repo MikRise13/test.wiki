@@ -1,4 +1,5 @@
-
+***
+### Start of work
 
 It is necessary to clone the specification repository to the local developer’s computer.
 
@@ -6,27 +7,38 @@ It is necessary to clone the specification repository to the local developer’s
 
 Install Swagger editor contained in the repository : `path`
 
+### Development of a new version of the API specification and rules for working with git branches:
 
-Разработка новой версии спецификации и правила работы c ветками git:
+* Before developing a specific task, you must create a new feature branch froom **dev** branch.
+* Locally need to do ``ckeckout`` to new feature branch.
 
-Перед разработкой определенной задачи необходимо создать ветку на основе dev
-Локально необходимо сделать ``ckeckout`` to new feature branch
 
-Разработка API спецификации осуществляется при помощи локального приложения Swagger Editor
-Редактор в реальном времени проверяет структуру и синтаксис спецификации, оповещает о найденных проблемах, подсвечивает ошибочные участки спецификации.
-При редактировании спецификации все изменения на лету сохраняются на жесткий диск пользователя.
+The specification API is developed using a local application **Swagger Editor**.
 
-После того как разработчик закончил редактирование спецификации у него есть возможность создать заглушку и локально ее развернуть для тестов
+The editor real-time checks the structure and syntax of the specification, notifies you of the problems found, highlights the erroneous parts of the specification.
 
-Промежуточные или финальные изменения отправляются в git при помощи коммитов:
-``git commit``
+When editing a specification, all changes are automatically saved to the user's hard disk.
 
-Как только вся работа в рамках текущей задачи была выполнена, необходимо выровнять текущую ветку разработки с основной веткой разработки(pull)
-После разрешения всех конфликтов необходимо создать PR в основную ветку разработки.
+The developer has the ability to create a stub and locally deploy it for tests
 
-Вашу работу должны проверить другие разработчики или сотрудник с ролью reviewer. После проверки и подтверждения ваших изменений(должно подтвердить минимум 2 человека) у вас появится возможность сделать merge в основную ветку разработки.
-Если в ходе проверки у проверяющих членов команды возникли вопросы или замечания они должны пометить PR как необходимый к доработке, а разработчик должен ответить на их вопросы и исправить все ошибки, после чего изменения проходят повторную проверку.
-После того merge успешно выполнен необходимо удалить текущую ветку по текущей задаче.
+Intermediate or final changes are sent to git using commits. All changes **should be applied only** to the current feature branch.
+
+### Pull Request rules for dev branch
+
+* Before sending Pull Request, you need to make `pull` from **dev** branch to catch up with other developers.
+After the resolution of all conflicts, it is necessary to create PR to **dev** branch.
+
+* Your changes should be checked by other team members. After checking and confirming your changes, you will have the opportunity to merge into dev branch. **Developer must have at least 2 confirmations**.
+
+* If during the review the reviewer left a comment with a question or found an error, he should mark the Pull Request as **need of improvement** before merging.
+
+* The developer must answer all questions and correct all errors, after which the changes are reviewed again.
+
+* The developer having two confirmations, can merge feature branch to dev branch.
+
+* After the merge is successfully completed, the developer must delete the current feature branch.
+
+### Work Rules for CI/SD
 
 После обновления основной ветки разработки CI/SD создает заглушку и публикует ее по адресу host/stubs/{branch_name}
 Как только все задачи текущего спринта выполнены, команда QA тестирует заглушку для основной ветки разработки.
@@ -36,4 +48,3 @@ Install Swagger editor contained in the repository : `path`
 После прохождения всех тестов создается PR в мастер ветку. Merge осуществляет сотрудник с правами на merge в master
 Создается ветка для конкретной версии API спецификации
 К текущему коммиту добавляется тег с обозначением версии API
- 
