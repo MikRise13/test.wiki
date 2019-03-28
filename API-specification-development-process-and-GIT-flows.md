@@ -87,7 +87,7 @@ After the resolution of all conflicts, it is necessary to create PR to ***dev fo
 
 ![s](https://github.com/MikRise13/test/blob/master/p.jpg)
 
-***
+### Reference Documentation
 
 Git documentation : [https://git-scm.com/doc](https://git-scm.com/doc)
 
