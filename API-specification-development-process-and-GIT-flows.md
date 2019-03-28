@@ -6,6 +6,8 @@ It is necessary to clone the specification repository to the local developer’s
 
 Install Swagger editor contained in the repository : `path`
 
+[API specification](https://github.com/MikRise13/test/blob/master/openapi.yaml)
+
 # Development of a new version of the API specification and rules for working with git branches:
 
 * Before developing a specific task, the developer must create a new feature branch froom **dev** branch.
