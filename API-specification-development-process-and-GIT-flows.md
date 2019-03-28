@@ -6,23 +6,23 @@ It is necessary to clone the specification repository to the local developer’s
 
 Install Swagger editor contained in the repository : `path`
 
-[API specification](/MikRise13/test/blob/master/openapi.yaml)
+The specification file is located here: [API specification](/MikRise13/test/blob/master/openapi.yaml)
 
 # Development of a new version of the API specification and rules for working with git branches:
 
-* Before developing a specific task, the developer must create a new feature branch froom **dev** branch.
-* Locally need to do ``ckeckout`` to new feature branch.
+* Before developing a specific task, the developer must create a new feature branch from **dev** branch.
+* Then ``ckeckout`` to new feature branch locally.
 
 
 ***
 
 The specification API is developed using a local application **Swagger Editor**.
 
-The editor real-time checks the structure and syntax of the specification, notifies you of the problems found, highlights the erroneous parts of the specification.
+The editor checks the structure and syntax of the specification in real-time, notifies you of the problems found, and highlights the errors. You can learn more about it [Here](https://swagger.io/tools/swagger-editor/) and try it online [Here](https://editor.swagger.io/)
 
 When editing a specification, all changes are automatically saved to the user's hard disk.
 
-The developer has the ability to create a stub and locally deploy it for tests
+The developer has the ability to create and run stub locally for tests. Currently only Spring Boot server stubs can be generated via scripts files located in `stubs_generation/` folder, but many more can be done. You can check all possible options [Here](https://github.com/swagger-api/swagger-codegen)
 
 Intermediate or final changes are sent to git using commits. All changes **should be applied only** to the current feature branch.
 
