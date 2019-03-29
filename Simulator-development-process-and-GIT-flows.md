@@ -51,6 +51,9 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * Add `release candidate` **tag** for current commit
 * QA team tests the release candidate version
 * If the tests reveal problems, QA teem need to create a bug with a description of the problem and send the current release version for revision.
+* After passing all the tests created Pull Request to `master` branch.
+* Add a **tag** with the name of the version of the current API specification.
+* Сreate a release in GitHub control panel
 
 **Stabilization:**
 
