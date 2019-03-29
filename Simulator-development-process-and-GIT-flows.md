@@ -45,4 +45,9 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * After the merge is successfully completed, the developer must delete the current feature branch.
 
 ### Work Rules for CI/SD
-### Preparation for release
+### Preparation for release and stabilization
+
+* After completing all tasks assigned to the current release, `dev` branch merges to `staging` branch
+* Add `release candidate` **tag** for current commit
+* QA team tests the release candidate version
+*
