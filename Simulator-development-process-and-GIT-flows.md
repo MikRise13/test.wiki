@@ -72,7 +72,7 @@ and [https://simulator.mobilemoneyapi.io/](https://simulator.mobilemoneyapi.io/)
 
 ### Graphical process diagram
 
-![simulator process](https://github.com/MikRise13/test/blob/master/Simulator%20process.jpg)
+![simulator process](https://github.com/mobilemoneyapi/simulator/blob/dev/Simulator%20process.jpg)
 
 ### Reference Documentation
 
