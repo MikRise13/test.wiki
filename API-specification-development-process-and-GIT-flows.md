@@ -2,7 +2,7 @@
 
 It is necessary to clone the specification repository to the local developer’s computer.
 
-`git clone https://github.com/mobilemoneyapi/specification.git`.
+`https://github.com/mobilemoneyapi/specification.git`.
 
 Install Swagger editor contained in the repository : `path`
 
