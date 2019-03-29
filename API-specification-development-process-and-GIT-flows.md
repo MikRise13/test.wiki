@@ -71,6 +71,7 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * After passing all the tests created Pull Request to master branch.
 * Create a branch for a specific version of the API specification.
 * Add a **tag** with the name of the version of the current API specification.
+* Сreate a release in GitHub control panel
 
 # Support for specific specification versions and rules for working with specific version branches:
 
