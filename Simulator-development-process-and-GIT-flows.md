@@ -50,4 +50,12 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * After completing all tasks assigned to the current release, `dev` branch merges to `staging` branch
 * Add `release candidate` **tag** for current commit
 * QA team tests the release candidate version
-*
+* If the tests reveal problems, QA teem need to create a bug with a description of the problem and send the current release version for revision.
+
+**Stabilization:**
+
+* To fix bugs in the current release candidate, the developer must create a new staging fix branch from **staging** branch.
+* The rules described above are used to commit and create Pull Request.
+* All fixes merge to **staging** branche.
+* After all fixes for current `release candidate`, **staging** branche merge to **dev** branche
+* Add next `release candidate` **tag** for current commit
