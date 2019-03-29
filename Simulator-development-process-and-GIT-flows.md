@@ -27,6 +27,7 @@ When you add a comment the first line should be the task number:
 ```
 #2
 your comment
+```
 
 ### Pull Request rules for dev branch
 
