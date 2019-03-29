@@ -4,7 +4,7 @@ It is necessary to clone the specification repository to the local developer’s
 
 `https://github.com/mobilemoneyapi/specification.git`.
 
-Install Swagger editor contained in the repository : `path`
+Install Swagger editor contained in the repository.
 
 The specification file is located here: [API specification](/MikRise13/test/blob/master/openapi.yaml)
 
