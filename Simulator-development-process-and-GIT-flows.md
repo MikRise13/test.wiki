@@ -62,3 +62,7 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * All fixes merge to **staging** branche.
 * After all fixes for current `release candidate`, **staging** branche merge to **dev** branche
 * Add next `release candidate` **tag** for current commit
+
+### Reference Documentation
+
+Git documentation : [https://git-scm.com/doc](https://git-scm.com/doc)
