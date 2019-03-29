@@ -70,6 +70,8 @@ and [https://simulator.mobilemoneyapi.io/](https://simulator.mobilemoneyapi.io/)
 * After all fixes for current `release candidate`, **staging** branche merge to **dev** branche
 * Add next `release candidate` **tag** for current commit
 
+### Graphical process diagram
+
 ![simulator process](https://github.com/MikRise13/test/blob/master/Simulator%20process.jpg)
 
 ### Reference Documentation
