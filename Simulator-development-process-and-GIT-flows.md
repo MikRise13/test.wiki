@@ -27,3 +27,21 @@ When you add a comment the first line should be the task number:
 ```
 #2
 your comment
+
+### Pull Request rules for dev branch
+
+* Before sending Pull Request, you need to make `pull` from **dev** branch to catch up with other developers.
+After the resolution of all conflicts, it is necessary to create PR to **dev** branch.
+
+* Your changes should be checked by other team members. After checking and confirming your changes, you will have the opportunity to merge into dev branch. **Developer must have at least 2 confirmations**.
+
+* If during the review the reviewer left a comment with a question or found an error, he should mark the Pull Request as **need of improvement** before merging.
+
+* The developer must answer all questions and correct all errors, after which the changes are reviewed again.
+
+* The developer having two confirmations, can merge feature branch to dev branch.
+
+* After the merge is successfully completed, the developer must delete the current feature branch.
+
+### Work Rules for CI/SD
+### Preparation for release
