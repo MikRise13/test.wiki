@@ -45,6 +45,13 @@ After the resolution of all conflicts, it is necessary to create PR to **dev** b
 * After the merge is successfully completed, the developer must delete the current feature branch.
 
 ### Work Rules for CI/SD
+
+* CI/SD tracks all changes in the branches and after each change performs the project build for each branch
+* CI/SD sends report after all builds
+* If the build was a failure **GitHub** blocks the merge from this branch
+* CI/SD automatically deploys the application for branches **Staging** and **Master** on hosts [https://integration.simulator.mobilemoneyapi.io/](https://integration.simulator.mobilemoneyapi.io/)
+and [https://simulator.mobilemoneyapi.io/](https://simulator.mobilemoneyapi.io/) 
+
 ### Preparation for release and stabilization
 
 * After completing all tasks assigned to the current release, `dev` branch merges to `staging` branch
